@@ -20,9 +20,9 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-dotnet@v5
         with:
           dotnet-version: 8.0.x
 
@@ -60,6 +60,7 @@ jobs:
           # Depoda gizli anahtar olmamalı
           $hits = git grep -nE "gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}" -- . ':!tests/*'
           if ($hits) { $hits; throw "Possible secret committed" }
+          $global:LASTEXITCODE = 0   # git grep eşleşme bulamayınca 1 döner; bu başarıdır
 
       - name: Publish (win-x64, self-contained)
         run: dotnet publish src/Forge.Desktop/Forge.Desktop.csproj -c Release -r win-x64 --self-contained true -p:Version=${{ steps.ver.outputs.version }} -o artifacts/publish
@@ -139,7 +140,7 @@ jobs:
     runs-on: [self-hosted, windows, unreal]
     timeout-minutes: 240
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: E2E
         shell: pwsh
         run: |
