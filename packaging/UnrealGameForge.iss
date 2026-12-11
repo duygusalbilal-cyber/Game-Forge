@@ -12,7 +12,7 @@ AppId={{6B1E3D52-9C1A-4E7B-8F0D-5A2C7E4B9D13}
 AppName=Unreal Game Forge
 AppVersion={#AppVersion}
 AppPublisher=Unreal Game Forge
-AppPublisherURL=https://github.com/duygusalbilal-cyber/UNREAL-GAME-FORGE
+AppPublisherURL=https://github.com/duygusalbilal-cyber/Game-Forge
 DefaultDirName={autopf}\Unreal Game Forge
 DefaultGroupName=Unreal Game Forge
 ; Yönetici yetkisi yalnızca kullanıcı "tüm kullanıcılar için" kurmayı seçerse istenir.

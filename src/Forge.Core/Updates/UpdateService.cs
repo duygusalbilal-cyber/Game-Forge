@@ -11,7 +11,7 @@ public sealed record UpdateInfo(Version Version, string Tag, string SetupUrl, st
 /// GitHub Releases üzerinden güncelleme denetimi. Kurulum dosyası indirildikten sonra aynı sürümün
 /// .sha256 dosyasıyla doğrulanır; uyuşmazsa silinir ve çalıştırılmaz.
 /// </summary>
-public sealed class UpdateService(HttpClient http, string owner = "duygusalbilal-cyber", string repo = "UNREAL-GAME-FORGE")
+public sealed class UpdateService(HttpClient http, string owner = "duygusalbilal-cyber", string repo = "Game-Forge")
 {
     public const string SetupAsset = "UNREAL-GAME-FORGE-SETUP.exe";
 
